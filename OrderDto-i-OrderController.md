@@ -9,6 +9,7 @@ Robert Musialik zrealizował już taska `JDP190901-4 OrderController - wstępna 
 `    private List<ProductDto> products;`  
 `    private String status;`  
 `    private LocalDateTime deliveryDate;`  
+`    private BigDecimal orderValue;`  
 `}`  
 
 Jeśli chodzi o sam interfejs, czyli metody kontrolera, to ich działanie było zasadniczo jasne:  
