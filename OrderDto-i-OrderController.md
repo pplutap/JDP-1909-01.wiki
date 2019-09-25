@@ -20,8 +20,6 @@ Jeśli chodzi o sam interfejs, czyli metody kontrolera, to ich działanie było 
 
 Doprecyzowania wymaga jedynie działanie metody odpowiadającej za dodawanie nowego zamówienia, ze względu na to, że metoda o podobnej funkcjonalności znajduje się również w kontrolerze `CartController` - znajduje się w nim metoda, która ma utworzyć zamówienie na podstawie koszyka.
 
-Aby nie dublować funkcjonalności wydaje się sensownym następujący podział:
-* metoda `createOrder()` w kontrolerze `CartController` powinna tworzyć zamówienie na podstawie koszyka; metoda przyjmowałaby dwa argumenty: `id` koszyka oraz obiekt `OrderDto` (z pustą listą produktów, bo i tak w miejsce tej listy byłaby wstawiana lista z koszyka);
-* metoda `createOrder()` w kontrolerze `OrderController` powinna tworzyć zamówienie od podstaw; metoda przyjmowałaby pełny obiekt `OrderDto` łącznie z listą produktów.
+Ustaliliśmy, że obie metody będą działać tak samo, tzn. będą tworzyć zamówienie na podstawie istniejącego w systemie koszyka.
 
 Chciałbym prosić wszystkich o zapoznanie się z tą propozycją i wyrażenie swojej opinii na czacie. Najłatwiej byłoby to zrobić na spotkaniu, ale nie ma sensu czekać z tym aż do piątku.
