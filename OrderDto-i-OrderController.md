@@ -23,4 +23,4 @@ Doprecyzowania wymaga jedynie działanie metody odpowiadającej za dodawanie now
 
 Ustaliliśmy, że obie metody będą działać tak samo, tzn. będą tworzyć zamówienie na podstawie istniejącego w systemie koszyka.
 
-Chciałbym prosić wszystkich o zapoznanie się z tą propozycją i wyrażenie swojej opinii na czacie. Najłatwiej byłoby to zrobić na spotkaniu, ale nie ma sensu czekać z tym aż do piątku.
+Ponieważ nikt nie zgłosił uwag, uznajemy specyfikację za ustaloną w powyższym kształcie.
